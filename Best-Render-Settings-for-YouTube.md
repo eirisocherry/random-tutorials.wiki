@@ -26,7 +26,7 @@ To fix 'overexposure/blending modes' apply `Levels` effect and turn `Clip to Out
 - Grain kills quality, if you really need it, then make it super strong, so youtube compression doesn't delete it  
 - FXAA: https://www.plugineverything.com/fxaa  
 - SimpleLight: https://www.youtube.com/watch?v=W4bK-22gUEk  
-- When you finished your edit, render it in uncompressed 32-bit .exr:  
+- When you finished making your edit, render it in uncompressed 32-bit .exr:  
 ![image](https://github.com/user-attachments/assets/f5b35a6f-cfd6-4be6-be07-139ec31d6428)  
 - DJV (image sequence previewer, that supports exr): https://darbyjohnston.github.io/DJV/  
 
