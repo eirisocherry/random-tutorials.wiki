@@ -3,9 +3,13 @@
 <br>
 
 Ut Video (.avi): https://www.videohelp.com/software/Ut-Video-Codec-Suite  
-Dxtory: [buy](https://exkode.com/dxtory-features-en.html)  
-Avifrate (avi framerate changer): https://github.com/bLightZP/AVI-frame-rate-changer  
-Influx (allows to import 1k+ fps avi files into after effects): [buy](https://www.autokroma.com/Influx/)  
+Dxtory (video recorder): [buy](https://exkode.com/dxtory-features-en.html)  
+
+If you're using Vegas Pro and want to change avi's framerate  
+Avifrate: https://github.com/bLightZP/AVI-frame-rate-changer  
+
+If you want to be able to import 1k+ fps avi files into after effects  
+Influx: [buy](https://www.autokroma.com/Influx/)  
 
 <br>
 </details>
