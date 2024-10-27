@@ -28,3 +28,5 @@ If you want the best quality on youtube, then render in 8k resolution and 48-60 
 
 YouTube playback settings: https://www.youtube.com/account_playback  
 ![image](https://github.com/user-attachments/assets/a32ce426-a219-4234-8bd6-183993a4e295)  
+
+### Comparison
