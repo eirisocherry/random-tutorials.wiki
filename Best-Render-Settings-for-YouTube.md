@@ -20,13 +20,16 @@ Influx: [buy](https://www.autokroma.com/Influx/)
 <summary> Making edit in After Effects </summary>
 <br>
 
-- Set 32-bit project for best results  
+1. Set 32-bit project for best results  
 To fix 'overexposure/blending modes' apply `Levels` effect and turn `Clip to Output Black` and `Clip to Output White` to `On`  
-- Best framerates to make edits in are 16/20/24 fps  
-- Grain kills quality, if you really need it, then make it super strong, so youtube compression doesn't delete it  
+2. Set framerate of your edit to <16/20/24> (these are the best framerates to make edits in)  
+3. Effects
+- Amazing grain: `Renoiser` effect from `RG Magic Bullet Looks` plugin  
+Grain kills quality, don't use it for no reason!  
+But if you really need it, then make it super strong, so youtube compression doesn't delete it  
 - FXAA: https://www.plugineverything.com/fxaa  
 - SimpleLight: https://www.youtube.com/watch?v=W4bK-22gUEk  
-- When you finished making your edit, render it in uncompressed 32-bit .exr:  
+4. When you finished making your edit, render it in uncompressed 32-bit .exr:  
 ![image](https://github.com/user-attachments/assets/f5b35a6f-cfd6-4be6-be07-139ec31d6428)  
 - DJV (image sequence previewer, that supports exr): https://darbyjohnston.github.io/DJV/  
 
