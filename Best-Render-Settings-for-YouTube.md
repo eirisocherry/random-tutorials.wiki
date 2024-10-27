@@ -8,7 +8,7 @@ Dxtory (video recorder): [buy](https://exkode.com/dxtory-features-en.html)
 If you're using Vegas Pro and want to change avi's framerate  
 Avifrate: https://github.com/bLightZP/AVI-frame-rate-changer  
 
-If you want to be able to import 1k+ fps avi files into after effects  
+If you want to be able to import 1k+ fps avi files into After Effects  
 Influx: [buy](https://www.autokroma.com/Influx/)  
 
 <br>
