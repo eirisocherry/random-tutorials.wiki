@@ -1,1 +1,5 @@
-Welcome to the random-tutorials wiki!
+#
+#
+# There's a menu on the right! ---------------------------------->
+#
+#
