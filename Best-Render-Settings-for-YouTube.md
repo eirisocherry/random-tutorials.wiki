@@ -22,7 +22,7 @@ Topaz Video AI 5.2.0 or higher: [buy](https://www.topazlabs.com/topaz-video-ai)
 <summary> Topaz preset </summary>
 <br>
 
-![image](https://github.com/user-attachments/assets/16be2629-7763-40d2-8c15-49ff1b664efe)  
+![image](https://github.com/user-attachments/assets/c79b193c-2c5e-4819-9617-37619695b8e7)  
 ![image](https://github.com/user-attachments/assets/a26269ad-580f-4b48-85bf-9c8f367ffbac)  
 ![image](https://github.com/user-attachments/assets/6fdfe162-6438-42f0-a97f-bd4bbcf0f617)  
 
