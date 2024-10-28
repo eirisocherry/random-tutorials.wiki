@@ -78,9 +78,8 @@ Since Topaz doesn't support exr import, you need to render your edit in 16-bit t
 
 ![image](https://github.com/user-attachments/assets/a9ea1011-8098-41e8-b2c0-f3878f698fca)  
 
-Quicktime (.mov): https://support.apple.com/en-us/106375  
-For good quality on youtube, render in 4k resolution and 48-60 fps via `prores 4444 xq` codec  
-If you want the best quality on youtube, then render in 8k resolution and 48-60 fps via `prores 4444 xq` codec  
+For good quality on youtube, render in 4k resolution and 48-60 fps via `UtVideo YUV444 BT.709 VCM` codec  
+If you want the best quality on youtube, then render in 8k resolution and 48-60 fps via `UtVideo YUV444 BT.709 VCM` codec  
 
 <br>
 </details>
