@@ -2,14 +2,48 @@
 <summary> Clips recording </summary>
 <br>
 
+<details>
+<summary> >>> Ut Video Codec Suite </summary>
+<br>
+
 Ut Video (.avi): https://www.videohelp.com/software/Ut-Video-Codec-Suite  
-Dxtory (video recorder): [buy](https://exkode.com/dxtory-features-en.html)  
+
+<br>
+</details>
+
+<details>
+<summary> >>> Bandicam (video recorder) </summary>
+<br>
+
+Bandicam: [buy](https://www.bandicam.com/)  
+
+<br>
+</details>
+
+<details>
+<summary> >>> Dxtory (video recorder) </summary>
+<br>
+
+It doesn't detected a lot of games  
+Dxtory: [buy](https://exkode.com/dxtory-features-en.html)  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> AVI framerate changer </summary>
+<br>
 
 If you're using Vegas Pro and want to change avi's framerate  
 Avifrate: https://github.com/bLightZP/AVI-frame-rate-changer  
 
 If you want to be able to import 1k+ fps avi files into After Effects  
 Influx: [buy](https://www.autokroma.com/Influx/)  
+
+<br>
+</details>
+
 
 <br>
 </details>
@@ -110,9 +144,39 @@ YouTube playback settings: https://www.youtube.com/account_playback
 </details>
 
 
+
 <details>
 <summary> Comparison </summary>
 <br>
+
+
+<details>
+<summary> >>> Videos (open them in separate tabs to compare) </summary>
+<br>
+
+YUV444 (accurate colors): https://www.youtube.com/watch?v=TXMr1R6Pbo8  
+RGB (wrong colors): https://www.youtube.com/watch?v=t0OLbfcgf68  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> Images (open them in separate tabs to compare) </summary>
+<br>
+
+Original:  
+![original](https://github.com/user-attachments/assets/4a4703c3-05ef-4cdc-a0ee-ad175e5e568a)  
+
+YUV444 (screenshot from youtube)  
+![yuv](https://github.com/user-attachments/assets/2f3bdb0d-0a1b-46c5-a995-d8d15fed32c2)  
+
+RGB (screenshot from youtube)  
+![rgb](https://github.com/user-attachments/assets/2ef6fd6a-45d1-4bec-9fc9-851744026e8e)  
+
+<br>
+</details>
+
 
 <br>
 </details>
