@@ -17,6 +17,17 @@ Influx: [buy](https://www.autokroma.com/Influx/)
 
 
 <details>
+<summary> Making edit in Vegas Pro </summary>
+<br>
+
+
+
+<br>
+</details>
+
+
+
+<details>
 <summary> Making edit in After Effects </summary>
 <br>
 
