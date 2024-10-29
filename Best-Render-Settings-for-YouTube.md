@@ -24,7 +24,7 @@ Bandicam: [buy](https://www.bandicam.com/)
 <summary> >>> Dxtory (video recorder) </summary>
 <br>
 
-It doesn't detected a lot of games  
+It doesn't detect a lot of games :(  
 Dxtory: [buy](https://exkode.com/dxtory-features-en.html)  
 
 <br>
