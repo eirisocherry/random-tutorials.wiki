@@ -11,21 +11,29 @@ Ut Video (.avi): https://www.videohelp.com/software/Ut-Video-Codec-Suite
 <br>
 </details>
 
+
 <details>
 <summary> >>> Bandicam (video recorder) </summary>
 <br>
 
 Bandicam: [buy](https://www.bandicam.com/)  
 
+![Screenshot_175](https://github.com/user-attachments/assets/3f9c3cad-723a-47ec-9f23-9053617000d9)  
+![image](https://github.com/user-attachments/assets/2f9deebb-d973-4bce-8364-4a5f009bf9e2)  
+
 <br>
 </details>
+
 
 <details>
 <summary> >>> Dxtory (video recorder) </summary>
 <br>
 
-It doesn't detect a lot of games :(  
+It doesn't detect some games, so I recommend you to use bandicam instead  
 Dxtory: [buy](https://exkode.com/dxtory-features-en.html)  
+
+![Screenshot_176](https://github.com/user-attachments/assets/1b569507-a547-45db-8a69-38b4ce5226a6)  
+![Screenshot_177](https://github.com/user-attachments/assets/8ba2275d-51ea-40f2-8241-1e50276f875b)  
 
 <br>
 </details>
