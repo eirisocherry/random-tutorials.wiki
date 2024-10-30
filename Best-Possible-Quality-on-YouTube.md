@@ -151,6 +151,12 @@ Since Topaz doesn't support exr import, you need to render your edit in 16-bit t
 <summary> Combining upscales </summary>
 <br>
 
+For better upscale, switch scale interpolation to bicubic, like this:  
+![image](https://github.com/user-attachments/assets/34f8aab8-2303-40fa-baf5-3c3196dcdebd)  
+
+When you done combining upscales, render the edit via `UtVideo RGB VCM` codec  
+![image](https://github.com/user-attachments/assets/6c262aeb-4aa5-4329-9ac4-d7cc1232d443)  
+
 <br>
 </details>
 
@@ -160,10 +166,10 @@ Since Topaz doesn't support exr import, you need to render your edit in 16-bit t
 <summary> Final render </summary>
 <br>
 
-![image](https://github.com/user-attachments/assets/a9ea1011-8098-41e8-b2c0-f3878f698fca)  
-
 For good quality on youtube, render in 4k resolution and 48-60 fps via `UtVideo YUV444 BT.709 VCM` codec  
 If you want the best quality on youtube, then render in 8k resolution and 48-60 fps via `UtVideo YUV444 BT.709 VCM` codec  
+![image](https://github.com/user-attachments/assets/fb011b0d-0921-437f-a8c9-f1c9f5666da1)  
+![image](https://github.com/user-attachments/assets/c0a44d68-f339-402f-96c5-244fbbfbbb8f)  
 
 <br>
 </details>
