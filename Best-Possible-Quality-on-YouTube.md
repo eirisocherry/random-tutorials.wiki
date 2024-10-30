@@ -1,3 +1,5 @@
+# YouTube upload recommendations: https://support.google.com/youtube/answer/1722171  
+
 <details>
 <summary> Clips recording </summary>
 <br>
@@ -166,6 +168,9 @@ When you done combining upscales, render the edit via `UtVideo RGB VCM` codec
 <summary> Final render </summary>
 <br>
 
+For accurate colors on youtube, you must use YUV instead of RGB:  
+![image](https://github.com/user-attachments/assets/3adf6f26-a56a-4f7d-80d9-0c485819e3df)  
+
 For good quality on youtube, render in 4k resolution and 48-60 fps via `UtVideo YUV444 BT.709 VCM` codec  
 If you want the best quality on youtube, then render in 8k resolution and 48-60 fps via `UtVideo YUV444 BT.709 VCM` codec  
 ![image](https://github.com/user-attachments/assets/fb011b0d-0921-437f-a8c9-f1c9f5666da1)  
@@ -193,7 +198,6 @@ YouTube playback settings: https://www.youtube.com/account_playback
 <details>
 <summary> Comparison </summary>
 <br>
-
 
 <details>
 <summary> >>> Videos (open them in separate tabs to compare) </summary>
