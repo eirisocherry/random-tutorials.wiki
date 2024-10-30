@@ -62,7 +62,12 @@ Influx: [buy](https://www.autokroma.com/Influx/)
 <summary> Making edit in Vegas Pro </summary>
 <br>
 
+### Project settings for the best quality and accurate colors
+![image](https://github.com/user-attachments/assets/4c88f87b-e2e5-4150-90fe-18a185f8d008)  
 
+### Render settings for lossless output
+![image](https://github.com/user-attachments/assets/3f65e6b9-b6aa-4d06-89cf-5c1e57038bae)  
+![image](https://github.com/user-attachments/assets/08f9d664-0ed3-4ed0-b289-ed954a05dbe9)  
 
 <br>
 </details>
@@ -77,12 +82,22 @@ Influx: [buy](https://www.autokroma.com/Influx/)
 To fix 'overexposure/blending modes' apply `Levels` effect and turn `Clip to Output Black` and `Clip to Output White` to `On`  
 2. Set framerate of your edit to <16/20/24> (these are the best framerates to make edits in)  
 3. Effects
-- Amazing grain: `Renoiser` effect from `RG Magic Bullet Looks` plugin  
+- Good grain: `Renoiser` effect from `RG Magic Bullet Looks` plugin  
 Grain kills quality, don't use it for no reason!  
 But if you really need it, then make it super strong, so youtube compression doesn't delete it  
 - FXAA: https://www.plugineverything.com/fxaa  
 - SimpleLight: https://www.youtube.com/watch?v=W4bK-22gUEk  
-4. When you finished making your edit, render it in uncompressed 32-bit .exr:  
+
+<br>
+</details>
+
+
+
+<details>
+<summary> Rendering edit in 32-bit EXR </summary>
+<br>
+
+When you finished making your edit, render it in uncompressed 32-bit .exr:  
 ![image](https://github.com/user-attachments/assets/f5b35a6f-cfd6-4be6-be07-139ec31d6428)  
 
 - DJV (image sequence previewer, that supports exr): https://darbyjohnston.github.io/DJV/  
@@ -133,7 +148,7 @@ Since Topaz doesn't support exr import, you need to render your edit in 16-bit t
 
 
 <details>
-<summary> After Effects upscale </summary>
+<summary> Combining upscales </summary>
 <br>
 
 <br>
