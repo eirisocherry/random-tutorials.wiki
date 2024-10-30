@@ -84,7 +84,23 @@ But if you really need it, then make it super strong, so youtube compression doe
 - SimpleLight: https://www.youtube.com/watch?v=W4bK-22gUEk  
 4. When you finished making your edit, render it in uncompressed 32-bit .exr:  
 ![image](https://github.com/user-attachments/assets/f5b35a6f-cfd6-4be6-be07-139ec31d6428)  
+
 - DJV (image sequence previewer, that supports exr): https://darbyjohnston.github.io/DJV/  
+
+
+<details>
+<summary> >>> Why render in 32-bit if youtube only supports 8-bit </summary>
+<br>
+
+If you render directly in 8-bit, you risk losing your bright colors, because during rendering after effects can sometimes temporary switch your project from 32-bit to 8-bit, that breaks a lot of effects:  
+![8bitbad](https://github.com/user-attachments/assets/0b48e828-f0f3-4db2-a6b9-2e7d2c87a9d3)  
+
+But if you render in 32-bit first and then render the 32-bit result in 8-bit, all your colors visually will remain the same, because those effects no longer exist:  
+![32bitgood](https://github.com/user-attachments/assets/558abbd9-405b-4a90-b879-ea8ee9c8d1dd)  
+
+<br>
+</details>
+
 
 <br>
 </details>
