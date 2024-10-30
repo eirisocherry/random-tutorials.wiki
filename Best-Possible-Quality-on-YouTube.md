@@ -92,7 +92,7 @@ But if you really need it, then make it super strong, so youtube compression doe
 <summary> >>> Why render in 32-bit if youtube only supports 8-bit </summary>
 <br>
 
-If you render directly in 8-bit, you risk losing your bright colors, because during rendering after effects can sometimes temporary switch your project from 32-bit to 8-bit, that breaks a lot of effects:  
+If you render directly in 8-bit, you risk losing your bright colors, because during rendering after effects can sometimes temporarily switch your project from 32-bit to 8-bit, that breaks a lot of effects:  
 ![8bitbad](https://github.com/user-attachments/assets/0b48e828-f0f3-4db2-a6b9-2e7d2c87a9d3)  
 
 But if you render in 32-bit first and then render the 32-bit result in 8-bit, all your colors visually will remain the same, because those effects no longer exist:  
