@@ -1,5 +1,3 @@
-# YouTube upload recommendations: https://support.google.com/youtube/answer/1722171  
-
 <details>
 <summary> Clips recording </summary>
 <br>
@@ -168,11 +166,57 @@ When you done combining upscales, render the edit via `UtVideo RGB VCM` codec
 <summary> Final render </summary>
 <br>
 
-For accurate colors on youtube, you must use YUV instead of RGB:  
+### YouTube upload recommendations
+https://support.google.com/youtube/answer/1722171  
+
+### YouTube codecs
+Full HD videos get AVC1 codec (worst quality)  
+2K+ videos get VP9 codec (good quality)  
+8K videos get AV1 codec (best quality)  
+Popular Full HD videos can get VP9/AV1 codec  
+
+<details>
+<summary> >>> Force AV1 codec </summary>
+<br>
+
+YouTube playback settings: https://www.youtube.com/account_playback  
+![image](https://github.com/user-attachments/assets/a32ce426-a219-4234-8bd6-183993a4e295)  
+
+<br>
+</details>
+
+### Resolution
+8k (best quality)  
+4k  
+2k  
+1k  
+...  
+144p (worst quality)  
+
+### Colors
+For accurate colors on youtube, you must render in YUV instead of RGB  
 ![image](https://github.com/user-attachments/assets/3adf6f26-a56a-4f7d-80d9-0c485819e3df)  
 
-For good quality on youtube, render in 4k resolution and 48-60 fps via `UtVideo YUV444 BT.709 VCM` codec  
-If you want the best quality on youtube, then render in 8k resolution and 48-60 fps via `UtVideo YUV444 BT.709 VCM` codec  
+### FPS
+48-60 fps videos get x1.5 more bitrate  
+If you fake FPS for low framerate videos you will get better quality  
+
+**Original FPS -> Fake FPS**  
+
+15 -> 15 * 4 = 60  
+16 -> 16 * 3 = 48  
+20 -> 20 * 3 = 60  
+24 -> 24 * 2 = 48  
+30 -> 30 * 2 = 60  
+
+
+### Formats
+You can choose any format below, on YouTube they all will look almost the same  
+
+<details>
+<summary> >>> Lossless avi (extreme file size) </summary>
+<br>
+
 ![image](https://github.com/user-attachments/assets/fb011b0d-0921-437f-a8c9-f1c9f5666da1)  
 ![image](https://github.com/user-attachments/assets/c0a44d68-f339-402f-96c5-244fbbfbbb8f)  
 
@@ -180,15 +224,30 @@ If you want the best quality on youtube, then render in 8k resolution and 48-60 
 </details>
 
 
-
 <details>
-<summary> Force AV1 (best youtube codec) </summary>
+<summary> >>> AfterCodecs lossy mp4 (small file size) </summary>
 <br>
 
-- Youtube uses AV1 codec only in 8k videos or popular full hd videos  
+AfterCodecs: [Buy](https://www.autokroma.com/AfterCodecs)  
 
-YouTube playback settings: https://www.youtube.com/account_playback  
-![image](https://github.com/user-attachments/assets/a32ce426-a219-4234-8bd6-183993a4e295)  
+Best quality
+![image](https://github.com/user-attachments/assets/12bf0816-3ea7-4495-91de-56636fbc0fab)  
+
+Good quality  
+![image](https://github.com/user-attachments/assets/f331e4d4-2d2a-486f-9dd5-c21dd770b71a)  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> Media Encoder lossy mp4 (small file size) </summary>
+<br>
+
+
+<br>
+</details>
+
 
 <br>
 </details>
