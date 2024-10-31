@@ -12,6 +12,18 @@ Ut Video (.avi): https://www.videohelp.com/software/Ut-Video-Codec-Suite
 </details>
 
 
+
+<details>
+<summary> >>> K-Lite Codec Pack (video player) </summary>
+<br>
+
+K-Lite Codec Pack: https://codecguide.com/download_kl.htm  
+
+<br>
+</details>
+
+
+
 <details>
 <summary> >>> Bandicam (video recorder) </summary>
 <br>
