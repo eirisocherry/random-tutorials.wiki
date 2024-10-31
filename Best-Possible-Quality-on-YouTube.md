@@ -214,11 +214,16 @@ Original FPS -> Fake FPS
 
 
 <details>
-<summary> Final render </summary>
+<summary> Final render for YouTube </summary>
 <br>
 
-### Formats
 You can choose any format below, on YouTube they all will look almost the same  
+
+MP4: 100k bitrate ~= 1 gigabyte per minute  
+for edits you better use 240k  
+for long videos such as tutorials you prolly want to use 50k  
+
+### After Effects  
 
 <details>
 <summary> >>> Ut Video (lossless avi: extreme file size) </summary>
@@ -240,10 +245,6 @@ Render settings
 
 AfterCodecs: [Buy](https://www.autokroma.com/AfterCodecs)  
 
-100k bitrate ~= 1 gigabyte per minute  
-for edits you better use 240k  
-for long videos such as tutorials you prolly want to use 50k  
-
 Render settings (the rendered file will be glitchy in after effects, but on youtube it will be fine)  
 ![image](https://github.com/user-attachments/assets/12bf0816-3ea7-4495-91de-56636fbc0fab)  
 ![image](https://github.com/user-attachments/assets/c0a44d68-f339-402f-96c5-244fbbfbbb8f)  
@@ -259,10 +260,6 @@ Render settings (the rendered file will be glitchy in after effects, but on yout
 Media Encoder is buggy + it doesn't support a lot of framerates (I recommend you to use AfterCodecs instead)  
 ![Screenshot_153](https://github.com/user-attachments/assets/16f4303d-b096-44fe-86b6-28e018a7d982)  
 
-100k bitrate ~= 1 gigabyte per minute  
-for edits you better use 240k  
-for long videos such as tutorials you prolly want to use 50k  
-
 Render settings  
 ![1](https://github.com/user-attachments/assets/0d787e2e-9f57-46aa-b7a7-12fa6378db31)  
 ![2](https://github.com/user-attachments/assets/4df5f885-65b2-4921-8be2-b3acb38c50c6)  
@@ -270,6 +267,30 @@ Render settings
 <br>
 </details>
 
+### Vegas Pro
+
+<details>
+<summary> >>> Ut Video (lossless avi: small file size) </summary>
+<br>
+
+Render settings
+![image](https://github.com/user-attachments/assets/9af78f67-b545-46c2-916e-b9fbdc6f54a7)  
+![image](https://github.com/user-attachments/assets/36b53871-7a26-4277-b72b-80ffd1ea7914)  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> MAGIX AVC/AAC MP4 (lossy mp4: small file size) </summary>
+<br>
+
+Render settings  
+![image](https://github.com/user-attachments/assets/d68066f7-df7b-4c12-91c8-687bccaea2f7)  
+![image](https://github.com/user-attachments/assets/8e574ad7-dd61-4519-b13a-0dc65bb3010a)  
+
+<br>
+</details>
 
 <br>
 </details>
