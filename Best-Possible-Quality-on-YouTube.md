@@ -163,10 +163,9 @@ When you done combining upscales, render the edit via `UtVideo RGB VCM` codec
 
 
 <details>
-<summary> YouTube recommendations </summary>
+<summary> YouTube upload recommendations </summary>
 <br>
 
-### YouTube upload recommendations
 https://support.google.com/youtube/answer/1722171  
 
 ### YouTube codecs
