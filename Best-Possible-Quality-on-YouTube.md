@@ -232,9 +232,6 @@ AfterCodecs: [Buy](https://www.autokroma.com/AfterCodecs)
 Best quality
 ![image](https://github.com/user-attachments/assets/12bf0816-3ea7-4495-91de-56636fbc0fab)  
 
-Good quality  
-![image](https://github.com/user-attachments/assets/f331e4d4-2d2a-486f-9dd5-c21dd770b71a)  
-
 <br>
 </details>
 
