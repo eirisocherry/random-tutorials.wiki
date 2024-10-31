@@ -220,8 +220,8 @@ Original FPS -> Fake FPS
 You can choose any format below, on YouTube they all will look almost the same  
 
 MP4: 100k bitrate ~= 1 gigabyte per minute  
-for edits you better use 240k  
-for long videos such as tutorials you prolly want to use 50k  
+for edits you better use 240k bitrate  
+for long videos such as tutorials you prolly want to use 50k bitrate  
 
 ### After Effects  
 
