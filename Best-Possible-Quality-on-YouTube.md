@@ -163,7 +163,7 @@ When you done combining upscales, render the edit via `UtVideo RGB VCM` codec
 
 
 <details>
-<summary> Final render </summary>
+<summary> YouTube recommendations </summary>
 <br>
 
 ### YouTube upload recommendations
@@ -208,14 +208,25 @@ Original FPS -> Fake FPS
 24 -> 24 * 2 = 48  
 30 -> 30 * 2 = 60  
 
+<br>
+</details>
+
+
+
+<details>
+<summary> Final render </summary>
+<br>
 
 ### Formats
 You can choose any format below, on YouTube they all will look almost the same  
 
 <details>
-<summary> >>> Lossless avi (extreme file size) </summary>
+<summary> >>> Ut Video (lossless avi: extreme file size) </summary>
 <br>
 
+Ut Video Codec Suite: https://www.videohelp.com/software/Ut-Video-Codec-Suite  
+
+Render settings  
 ![image](https://github.com/user-attachments/assets/fb011b0d-0921-437f-a8c9-f1c9f5666da1)  
 ![image](https://github.com/user-attachments/assets/c0a44d68-f339-402f-96c5-244fbbfbbb8f)  
 
@@ -224,7 +235,7 @@ You can choose any format below, on YouTube they all will look almost the same
 
 
 <details>
-<summary> >>> AfterCodecs lossy mp4 (small file size) </summary>
+<summary> >>> AfterCodecs (lossy mp4: small file size) </summary>
 <br>
 
 AfterCodecs: [Buy](https://www.autokroma.com/AfterCodecs)  
@@ -233,16 +244,28 @@ AfterCodecs: [Buy](https://www.autokroma.com/AfterCodecs)
 for edits you better use 240k  
 for long videos such as tutorials you prolly want to use 50k  
 
+Render settings (the rendered file will be glitchy in after effects, but on youtube it will be fine)  
 ![image](https://github.com/user-attachments/assets/12bf0816-3ea7-4495-91de-56636fbc0fab)  
+![image](https://github.com/user-attachments/assets/c0a44d68-f339-402f-96c5-244fbbfbbb8f)  
 
 <br>
 </details>
 
 
 <details>
-<summary> >>> Media Encoder lossy mp4 (small file size) </summary>
+<summary> >>> Media Encoder (lossy mp4: small file size) </summary>
 <br>
 
+Media Encoder is buggy + it doesn't support a lot of framerates (I recommend you to use AfterCodecs instead)  
+![Screenshot_153](https://github.com/user-attachments/assets/16f4303d-b096-44fe-86b6-28e018a7d982)  
+
+100k bitrate ~= 1 gigabyte per minute  
+for edits you better use 240k  
+for long videos such as tutorials you prolly want to use 50k  
+
+Render settings  
+![1](https://github.com/user-attachments/assets/0d787e2e-9f57-46aa-b7a7-12fa6378db31)  
+![2](https://github.com/user-attachments/assets/4df5f885-65b2-4921-8be2-b3acb38c50c6)  
 
 <br>
 </details>
