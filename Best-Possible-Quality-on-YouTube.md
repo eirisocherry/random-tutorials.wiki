@@ -270,7 +270,7 @@ Render settings
 ### Vegas Pro
 
 <details>
-<summary> >>> Ut Video (lossless avi: small file size) </summary>
+<summary> >>> Ut Video (lossless avi: extreme file size) </summary>
 <br>
 
 Render settings
