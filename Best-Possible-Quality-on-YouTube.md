@@ -53,6 +53,17 @@ Influx: [buy](https://www.autokroma.com/Influx/)
 </details>
 
 
+<details>
+<summary> >>> LosslessCut </summary>
+<br>
+
+Allows you to instantly cut long videos into short videos without quality loss  
+LosslessCut: https://github.com/mifi/lossless-cut  
+
+<br>
+</details>
+
+
 <br>
 </details>
 
