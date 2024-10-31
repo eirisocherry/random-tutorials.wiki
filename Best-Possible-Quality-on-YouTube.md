@@ -201,8 +201,7 @@ For accurate colors on youtube, you must render in YUV instead of RGB
 48-60 fps videos get x1.5 more bitrate  
 If you fake FPS for low framerate videos you will get better quality  
 
-**Original FPS -> Fake FPS**  
-
+Original FPS -> Fake FPS  
 15 -> 15 * 4 = 60  
 16 -> 16 * 3 = 48  
 20 -> 20 * 3 = 60  
