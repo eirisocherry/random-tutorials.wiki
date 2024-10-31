@@ -229,7 +229,10 @@ You can choose any format below, on YouTube they all will look almost the same
 
 AfterCodecs: [Buy](https://www.autokroma.com/AfterCodecs)  
 
-Best quality
+100k bitrate ~= 1 gigabyte per minute  
+for edits you better use 240k  
+for long videos such as tutorials you prolly want to use 50k  
+
 ![image](https://github.com/user-attachments/assets/12bf0816-3ea7-4495-91de-56636fbc0fab)  
 
 <br>
