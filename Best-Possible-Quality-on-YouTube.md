@@ -76,6 +76,19 @@ LosslessCut: https://github.com/mifi/lossless-cut
 </details>
 
 
+<details>
+<summary> >>> OBS (video recorder) </summary>
+<br>
+
+OBS: https://obsproject.com/  
+
+Video Encoder Settings: `x264-params=keyint=12:min-keyint=1:ref=1:bframes=0:qcomp=0.8:aq-strength=0.5:dct-decimate=0:fast-pskip=0:deblock=-2,-2:cabac=0:trellis=0`  
+![image](https://github.com/user-attachments/assets/cc3a980e-f7e0-4b62-b94d-6942a0617bc1)  
+
+<br>
+</details>
+
+
 <br>
 </details>
 
