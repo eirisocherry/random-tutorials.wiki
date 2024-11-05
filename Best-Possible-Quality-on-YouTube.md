@@ -116,7 +116,7 @@ Video Encoder Settings: `x264-params=keyint=12:min-keyint=1:ref=1:bframes=0:qcom
 
 1. Set 32-bit project for best results  
 To fix 'overexposure/blending modes' apply `Levels` effect and turn `Clip to Output Black` and `Clip to Output White` to `On`  
-2. Set framerate of your edit to <16/20/24> (these are the best framerates to make edits in)  
+2. Set framerate of your edit to 15-24 (these are the most cinematic ones)  
 3. Effects
 - Good grain: `Renoiser` effect from `RG Magic Bullet Looks` plugin  
 Grain kills quality, don't use it for no reason!  
