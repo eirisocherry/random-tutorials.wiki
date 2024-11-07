@@ -1,6 +1,4 @@
 ### Extract audio ids
-https://www.youtube.com/watch?v=PRJJYT0l7IE  
-https://getsolara.dev/  
 https://github.com/EdgeIY/infiniteyield  
 
 ### Download audio
