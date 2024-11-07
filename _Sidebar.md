@@ -1,3 +1,7 @@
-# Tutorials  
+# Clips
 * [How to fix laggy clips](https://github.com/eirisocherry/random-tutorials/wiki/How-to-fix-laggy-clips)  
 * [Best Possible Quality on YouTube](https://github.com/eirisocherry/random-tutorials/wiki/Best-Possible-Quality-on-YouTube)  
+
+# Roblox
+* [Scripts](https://github.com/eirisocherry/random-tutorials/wiki/Scripts)
+* [How to download any roblox audio](https://github.com/eirisocherry/random-tutorials/wiki/How-to-download-any-roblox-audio)
