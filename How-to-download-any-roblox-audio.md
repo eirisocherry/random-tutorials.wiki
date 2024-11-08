@@ -18,6 +18,8 @@ https://chromewebstore.google.com/detail/editthiscookies/hlgpnddmgbhkmilmcnejaib
 <summary> >>> Sounds location </summary>
 <br>
 
+Each script in "Modules" folder may contain sound ids, here are the main ones I found:  
+
 ![rivals](https://github.com/user-attachments/assets/69161e77-7df3-4668-8147-c4a0a0186b5e)  
 ![Screenshot_211](https://github.com/user-attachments/assets/915c3bee-ba11-4926-9434-37257beeac0e)  
 
@@ -363,6 +365,27 @@ local tbl_upvr = {
 "rbxassetid://17769583566"
 "rbxassetid://17769583804"
 "rbxassetid://17769893181"
+
+
+
+-- LootboxEffect
+rbxassetid://18182950485
+rbxassetid://18182950836
+rbxassetid://18182950182
+rbxassetid://18183233381
+rbxassetid://18184524463
+rbxassetid://18184413892
+rbxassetid://18184413727
+rbxassetid://18184413521
+rbxassetid://18184413295
+rbxassetid://18184509157
+rbxassetid://18184414067
+rbxassetid://83402774833713
+rbxassetid://139804361555491
+rbxassetid://78951730047565
+rbxassetid://83395955233446
+rbxassetid://7384906695
+rbxassetid://7384913560
 ```
 
 <br>
