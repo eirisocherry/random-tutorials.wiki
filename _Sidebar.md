@@ -3,5 +3,5 @@
 * [Best Possible Quality on YouTube](https://github.com/eirisocherry/random-tutorials/wiki/Best-Possible-Quality-on-YouTube)  
 
 # Roblox
-* [Scripts](https://github.com/eirisocherry/random-tutorials/wiki/Scripts)
+* [Injector & Scripts](https://github.com/eirisocherry/random-tutorials/wiki/Scripts)
 * [How to download any roblox audio](https://github.com/eirisocherry/random-tutorials/wiki/How-to-download-any-roblox-audio)
