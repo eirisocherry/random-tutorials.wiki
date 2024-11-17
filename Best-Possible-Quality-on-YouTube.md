@@ -340,8 +340,9 @@ Render settings
 <summary> >>> Videos (open them in separate tabs to compare) </summary>
 <br>
 
-YUV444 (accurate colors): https://www.youtube.com/watch?v=TXMr1R6Pbo8  
-RGB (wrong colors): https://www.youtube.com/watch?v=t0OLbfcgf68  
+AVI YUV444 (accurate colors): https://www.youtube.com/watch?v=TXMr1R6Pbo8  
+AVI RGB (wrong colors): https://www.youtube.com/watch?v=t0OLbfcgf68  
+MP4 YUV444 (accurate colors): https://www.youtube.com/watch?v=0lkKu5ELTqM  
 
 <br>
 </details>
