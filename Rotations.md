@@ -6,7 +6,7 @@ I will use CSGO and Blender as an example
 ![blender](https://github.com/user-attachments/assets/08aa5a0d-d116-4871-b647-1839f9881e0b)  
 2. In the 1st column write CSGO XYZ axis, in the 2nd write CSGO XYZ axis using blender axis
 ```
-[Table 1]
+[Table 1] [CSGO rotations]
 CSGO -> Blender
 X    -> -Y
 Y    ->  X
@@ -14,7 +14,7 @@ Z    ->  Z
 ```
 3. Get blender's euler rotation order and sort CSGO column so it matches the order
 ```
-[Table 2]
+[Table 2] [2nd column = rotations applying order]
 CSGO -> Blender (sorted by blender's YXZ euler order)
 Y    ->  X
 X    -> -Y
@@ -22,7 +22,7 @@ Z    ->  Z
 ```
 4. Duplicate the [Table 1], flip it and move minuses, so the 1st column is blender's XYZ axis 
 ```
-[Table 3]
+[Table 3] [Blender rotations]
 Blender <- CSGO
 X       <-  Y
 Y       <- -X
