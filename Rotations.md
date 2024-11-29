@@ -4,7 +4,7 @@ I will use CSGO and Blender as an example
 1. Take pictures in both CSGO and blender, where an object with zero rotations faces the same direction  
 ![csgo_axis](https://github.com/user-attachments/assets/7ca39964-cb4c-41e5-97bf-60a1bbb3a211)  
 ![blender](https://github.com/user-attachments/assets/08aa5a0d-d116-4871-b647-1839f9881e0b)  
-2. In the 1st column write CSGO XYZ axis, in the second write CSGO XYZ axis using blender axis
+2. In the 1st column write CSGO XYZ axis, in the 2nd column write CSGO XYZ axis using blender axis
 ```
 [Table 1]
 CSGO -> Blender
