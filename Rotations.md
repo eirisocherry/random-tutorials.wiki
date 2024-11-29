@@ -68,6 +68,9 @@ Orientation = ZYX Euler
 Rotation = ZYX Euler  
 ![ae_axis](https://github.com/user-attachments/assets/5ba67549-62f3-4999-86fe-f26efe22ba5e)  
 
+### BO2
+![bo2](https://github.com/user-attachments/assets/e6d0d862-32cf-419c-a522-1fc122d9882d)  
+
 ### Blender
 You can specify any Euler  
 ![blender](https://github.com/user-attachments/assets/08aa5a0d-d116-4871-b647-1839f9881e0b)  
