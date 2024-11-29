@@ -14,7 +14,7 @@ Z    ->  Z
 ```
 3. Get blender's euler rotation order and sort CSGO column so it matches the order
 ```
-[Table 2] [2nd column = rotations applying order]
+[Table 2] [2nd column = blender's rotation applying order]
 CSGO -> Blender (sorted by blender's YXZ euler order)
 Y    ->  X
 X    -> -Y
