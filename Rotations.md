@@ -1,5 +1,10 @@
-# How to convert angles from application_1 to application_2
-I will use CSGO and Blender as an example
+<details>
+<summary> How to convert angles from application_1 to application_2 </summary>
+<br>
+
+<details>
+<summary> >>> CSGO to Blender (easy) </summary>
+<br>
 
 1. Take pictures in both CSGO and Blender, where an object with zero rotations faces the same direction  
 ![csgo_axis](https://github.com/user-attachments/assets/7ca39964-cb4c-41e5-97bf-60a1bbb3a211)  
@@ -42,6 +47,18 @@ let blender_xyz_rot = [csgo_xyz_rot [1], -csgo_xyz_rot [0], csgo_xyz_rot[2]];
 6. Read the 2nd column of the [Table 2] to get the order that you need to apply rotations in  
 In my case, I need to apply rotations in XYZ order  
 
+<br>
+</details>
+
+<br>
+</details>
+
+
+
+<details>
+<summary> Axis collection </summary>
+<br>
+
 ### CSGO
 XYZ Euler  
 ![csgo_axis](https://github.com/user-attachments/assets/7ca39964-cb4c-41e5-97bf-60a1bbb3a211)  
@@ -54,4 +71,7 @@ Rotation = ZYX Euler
 ### Blender
 You can specify any Euler  
 ![blender](https://github.com/user-attachments/assets/08aa5a0d-d116-4871-b647-1839f9881e0b)  
+
+<br>
+</details>
 
