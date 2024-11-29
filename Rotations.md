@@ -50,6 +50,34 @@ In my case, I need to apply rotations in XYZ order
 <br>
 </details>
 
+
+
+<details>
+<summary> >>> BO2 to After Effects </summary>
+<br>
+
+```
+// BO2 -> AE
+// X   ->  Z
+// Y   -> -X
+// Z   -> -Y
+
+// BO2 -> AE (AE ZYX Euler)
+// Z   -> -Y
+// Y   -> -X
+// X   ->  Z
+// Apply order = YXZ (y orientation -> x rotation -> z rotation)
+
+// AE  -> BO2
+// X   -> -Y
+// Y   -> -Z
+// Z   ->  X
+// AE rotation = BO2[-Y, -Z, X];
+```
+
+<br>
+</details>
+
 <br>
 </details>
 
