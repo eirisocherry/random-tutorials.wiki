@@ -1,29 +1,57 @@
+# How to convert angles from application_1 to application_2
+I will use CSGO and Blender as an example
+
+1. Take pictures in both CSGO and blender, where an object with zero rotations faces the same direction  
+![csgo_axis](https://github.com/user-attachments/assets/7ca39964-cb4c-41e5-97bf-60a1bbb3a211)  
+![blender](https://github.com/user-attachments/assets/08aa5a0d-d116-4871-b647-1839f9881e0b)  
+2. In the 1st column write CSGO XYZ axis, in the second write CSGO XYZ axis using blender axis
+```
+[Table 1]
+CSGO -> Blender
+X    -> -Y
+Y    ->  X
+Z    ->  Z
+```
+3. Get blender's euler rotation order and sort CSGO column so it matches the order
+```
+[Table 2]
+CSGO -> Blender (sorted by blender's YXZ euler order)
+Y    ->  X
+X    -> -Y
+Z    ->  Z
+```
+3. Duplicate the [Table 1], flip it and move minuses, so the 1st column is blender's XYZ axis 
+```
+[Table 3]
+Blender <- CSGO
+X       <-  Y
+Y       <- -X
+Z       <-  Z
+```
+4. The 2nd column of the [Table 3] is the order for blender angles
+```
+// Java Script example
+
+// Calculate CSGO XYZ rotations
+let csgo_pyr = [31.571947, 167.327957, 80.460106]; // Pitch Yaw Roll
+let csgo_xyz = [csgo_pyr[2], csgo_pyr[0], csgo_pyr[1]]; // X Y Z rotations
+
+// Get blender rotations (writing in YXZ order)
+let blender_rotations = [csgo_xyz[1], -csgo_xyz[0], csgo_xyz[2]]; 
+```
+5. Read the 2nd column of the [Table 2] to get the order that you need to apply rotations in  
+In my case, I need to apply rotations in XYZ order  
+
 ### CSGO
-When rotations = 0, camera is looking towards X axis  
-Rotation using XYZ Euler  
+XYZ Euler  
 ![csgo_axis](https://github.com/user-attachments/assets/7ca39964-cb4c-41e5-97bf-60a1bbb3a211)  
 
 ### After Effects
-When rotations = 0, camera is looking towards Z axis  
-Orientation using XYZ Euler  
-Rotation using XYZ Euler  
+Orientation = ZYX Euler  
+Rotation = ZYX Euler  
 ![ae_axis](https://github.com/user-attachments/assets/5ba67549-62f3-4999-86fe-f26efe22ba5e)  
 
 ### Blender
-When rotations = 0, camera is looking towards -Y axis  
 You can specify any Euler  
 ![blender](https://github.com/user-attachments/assets/08aa5a0d-d116-4871-b647-1839f9881e0b)  
 
-### CSGO to After Effects
-X -> Z  
-Y -> -X  
-Z -> -Y  
-AE Euler is XYZ  
-Means filling the rotations in this order YZX  
-
-### After Effects to Blender
-X -> -X
-Y -> -Z
-Z -> -Y
-Blender Euler is YXZ (ZXY)
-Means filling the rotations in XYZ order 
