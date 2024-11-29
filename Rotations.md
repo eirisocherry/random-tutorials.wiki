@@ -3,7 +3,7 @@
 <br>
 
 <details>
-<summary> >>> CSGO to Blender (easy) </summary>
+<summary> >>> CSGO to Blender (easy / example / detailed guide) </summary>
 <br>
 
 1. Take pictures in both CSGO and Blender, where an object with zero rotations faces the same direction  
