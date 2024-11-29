@@ -20,7 +20,7 @@ Y    ->  X
 X    -> -Y
 Z    ->  Z
 ```
-3. Duplicate the [Table 1], flip it and move minuses, so the 1st column is blender's XYZ axis 
+4. Duplicate the [Table 1], flip it and move minuses, so the 1st column is blender's XYZ axis 
 ```
 [Table 3]
 Blender <- CSGO
@@ -28,7 +28,7 @@ X       <-  Y
 Y       <- -X
 Z       <-  Z
 ```
-4. The 2nd column of the [Table 3] is the order for blender angles
+5. The 2nd column of the [Table 3] is the order for blender angles
 ```
 // Java Script example
 
@@ -39,7 +39,7 @@ let csgo_xyz = [csgo_pyr[2], csgo_pyr[0], csgo_pyr[1]]; // X Y Z rotations
 // Get blender rotations (writing in YXZ order)
 let blender_rotations = [csgo_xyz[1], -csgo_xyz[0], csgo_xyz[2]]; 
 ```
-5. Read the 2nd column of the [Table 2] to get the order that you need to apply rotations in  
+6. Read the 2nd column of the [Table 2] to get the order that you need to apply rotations in  
 In my case, I need to apply rotations in XYZ order  
 
 ### CSGO
