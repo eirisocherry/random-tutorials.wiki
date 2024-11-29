@@ -6,7 +6,7 @@ I will use CSGO and Blender as an example
 ![blender](https://github.com/user-attachments/assets/08aa5a0d-d116-4871-b647-1839f9881e0b)  
 2. In the 1st column write CSGO XYZ axis, in the 2nd write CSGO XYZ axis using blender axis
 ```
-[Table 1] [CSGO rotations]
+[Table 1] [CSGO axis/rotations]
 CSGO -> Blender
 X    -> -Y
 Y    ->  X
@@ -22,22 +22,22 @@ Z    ->  Z
 ```
 4. Duplicate the [Table 1], flip it and move minuses, so the 1st column is blender's XYZ axis 
 ```
-[Table 3] [Blender rotations]
+[Table 3] [Blender axis/rotations]
 Blender <- CSGO
 X       <-  Y
 Y       <- -X
 Z       <-  Z
 ```
-5. The 2nd column of the [Table 3] is the order for blender angles
+5. The 2nd column of the [Table 3] is the order for blender rotations
 ```
 // Java Script example
 
 // Calculate CSGO XYZ rotations
-let csgo_pyr = [31.571947, 167.327957, 80.460106]; // Pitch Yaw Roll
-let csgo_xyz = [csgo_pyr[2], csgo_pyr[0], csgo_pyr[1]]; // X Y Z rotations
+let csgo_pyr = [31.571947, 167.327957, 80.460106]; // Pitch Yaw Roll rotations
+let csgo_xyz_rot = [csgo_pyr[2], csgo_pyr[0], csgo_pyr[1]]; // X Y Z rotations
 
 // Get blender rotations (writing in YXZ order)
-let blender_rotations = [csgo_xyz[1], -csgo_xyz[0], csgo_xyz[2]]; 
+let blender_xyz_rot = [csgo_xyz_rot [1], -csgo_xyz_rot [0], csgo_xyz_rot[2]]; 
 ```
 6. Read the 2nd column of the [Table 2] to get the order that you need to apply rotations in  
 In my case, I need to apply rotations in XYZ order  
