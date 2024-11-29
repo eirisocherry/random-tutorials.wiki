@@ -64,7 +64,7 @@ In my case, I need to apply rotations in XYZ order
 // Y   -> -X
 // Z   -> -Y
 
-// BO2 -> AE (AE ZYX Euler)
+// BO2 -> AE (Sorted by AE ZYX Euler)
 // Z   -> -Y
 // Y   -> -X
 // X   ->  Z
