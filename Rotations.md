@@ -1,5 +1,5 @@
 <details>
-<summary> How to convert angles from application_1 to application_2 </summary>
+<summary> How to convert rotations from application_1 to application_2 </summary>
 <br>
 
 <details>
