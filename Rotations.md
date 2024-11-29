@@ -56,6 +56,8 @@ In my case, I need to apply rotations in XYZ order
 <summary> >>> BO2 to After Effects </summary>
 <br>
 
+![bo2](https://github.com/user-attachments/assets/e6d0d862-32cf-419c-a522-1fc122d9882d)  
+![ae_axis](https://github.com/user-attachments/assets/5ba67549-62f3-4999-86fe-f26efe22ba5e)  
 ```
 // BO2 -> AE
 // X   ->  Z
