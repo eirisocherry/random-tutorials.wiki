@@ -5,3 +5,6 @@
 # Roblox
 * [Injector & Scripts](https://github.com/eirisocherry/random-tutorials/wiki/Injector-&-Scripts)
 * [How to download any roblox audio](https://github.com/eirisocherry/random-tutorials/wiki/How-to-download-any-roblox-audio)
+
+# Anime
+* [Anime editing](https://github.com/eirisocherry/random-tutorials/wiki/Anime-editing)
