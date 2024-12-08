@@ -17,3 +17,6 @@ https://animeclips.online/
 
 Find anime by screenshot:  
 https://trace.moe/  
+
+Find anime artist by picture:  
+https://iqdb.org/  
