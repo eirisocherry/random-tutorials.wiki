@@ -8,3 +8,6 @@
 
 # Anime
 * [Anime editing](https://github.com/eirisocherry/random-tutorials/wiki/Anime-editing)
+
+# Rotations
+* [Rotations](https://github.com/eirisocherry/random-tutorials/wiki/Rotations)
