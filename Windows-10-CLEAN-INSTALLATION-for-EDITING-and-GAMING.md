@@ -152,8 +152,8 @@ Microsoft Edge WebView2: https://go.microsoft.com/fwlink/p/?LinkId=2124703
 ### Most impactful
 - Scan and repair corrupted system DLL files  
 - Disable Windows Defender real time protection  
-- Disable Windows Defender with an utility  
-- Disable Windows Updates with an utility  
+- Disable Windows Defender: https://www.sordum.org/9480/  
+- Disable Windows Updates: https://www.sordum.org/9470/  
 
 ### Windows 10 Tweaker: https://win10tweaker.ru/  
 - Delete metro apps  
