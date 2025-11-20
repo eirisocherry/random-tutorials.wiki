@@ -4,7 +4,9 @@
 <summary> Getting ready </summary>
 <br>
 
-View and save your Windows 10 Licence Key (if you have a legal one): https://internet-lab.ru/winkey  
+- View and backup your Windows 10 Licence Key (if you have a legal one): https://internet-lab.ru/winkey  
+- Backup all your valuable data (passwords, game configs, plugins, scripts, presets, videos, photos etc) to a cloud or another disk that doesn't have windows installed on  
+- Download Windows 10 ISO and make a bootable usb flash:  
 Windows 10 ISO: https://uupdump.net/selectlang.php?id=c3d000fb-037b-488b-bf52-7530171bfbd3  
 Rufus (bootable usb flash maker): https://rufus.ie/en/  
 
@@ -107,7 +109,8 @@ Microsoft Edge WebView2 (for programs that use built-in browser): https://go.mic
 <summary> Network </summary>
 <br>
 
-Switch to Google DNS to 8888 8844  
+- Switch to Google DNS to 8888 8844  
+- MAC Adress Changer (allows to bypass automatic bans in some games, ex: roblox): https://technitium.com/tmac/  
 
 <br>
 </details>
