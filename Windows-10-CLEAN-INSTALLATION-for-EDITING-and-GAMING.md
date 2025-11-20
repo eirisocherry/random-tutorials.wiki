@@ -169,25 +169,25 @@ UtVideo codec: https://www.videohelp.com/software/Ut-Video-Codec-Suite
 ### Audio
 Focusrite (drivers for focusrite audio interface owners): https://downloads.focusrite.com/focusrite/scarlett-3rd-gen/scarlett-solo-3rd-gen  
 
-### Utility
-Lightshot: https://app.prntscr.com/en/index.html (set "Pause" and "End" binds)  
-DeskPins: https://efotinis.neocities.org/deskpins/  
+### Recording
+OBS: https://obsproject.com/  
 
 ### Clips
 LosslessCut (clips cutter): https://github.com/mifi/lossless-cut  
 Handbrake (video converter): https://handbrake.fr/  
 .NET 6.0 Desktop Runtime (required for handbrake to work): https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.36-windows-x64-installer?cid=getdotnetcore  
 
-### Recording
-OBS: https://obsproject.com/  
-
-### Roblox
-Roblox Account Manager: https://github.com/ic3w0lf22/Roblox-Account-Manager  
-- Set framerate cap to 0: `C:\Users\<USER>\AppData\Local\Roblox\GlobalBasicSettings_13.xml`  
+### Utility
+Lightshot: https://app.prntscr.com/en/index.html (set "Pause" and "End" binds)  
+DeskPins: https://efotinis.neocities.org/deskpins/  
 
 ### Coding
 Notepad++: https://github.com/notepad-plus-plus/notepad-plus-plus/releases (Settings > Preferences > Dark Mode)  
 Visual Studio Code: https://code.visualstudio.com/  
+
+### Roblox
+Roblox Account Manager: https://github.com/ic3w0lf22/Roblox-Account-Manager  
+- Set framerate cap to 0: `C:\Users\<USER>\AppData\Local\Roblox\GlobalBasicSettings_13.xml`  
 
 <br>
 </details>
