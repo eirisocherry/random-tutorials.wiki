@@ -260,7 +260,7 @@ Extensions:
 - Volume Master: https://chromewebstore.google.com/detail/volume-master/jghecgabfgfdldnmbfkhmffcabddioke  
 - Global Speed (change audio speed with pitch enabled): https://chromewebstore.google.com/detail/global-speed/jpbjcnkcffbooppibceonlgknpkniiff (enable "change pitch" option)  
 - Save image as Type: https://chromewebstore.google.com/detail/save-image-as-type/gabfmnliflodkdafenbcpjdlppllnemd?pli=1  
-- WhatFont: https://whatfonttool.com/  
+- WhatFont: https://chromewebstore.google.com/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm  
 
 ### Socials
 Discord: https://discord.com/ (disable overlays and startup on launch)  
