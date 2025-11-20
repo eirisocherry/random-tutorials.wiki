@@ -96,7 +96,7 @@ Please, never do this bs! If a crack is infected, then your data will be stolen 
 
 NEVER store sensitive data on your pc, especially credit cards and crypto  
 If your pc is connected to the internet, you're already at a risk of being hacked  
-If you install even one unlicensed application, browser extension, or a cracked program, you should assume your data has already been compromised  
+If you install even one unlicensed application, browser extension, or a cracked program, you should assume your data has already been stolen  
 
 For maximum security, get a second phone (preferably an iPhone) and use it exclusively for payments and storing sensitive data  
 Avoid connecting to Wi-Fi, use cellular data as it is more secure  
