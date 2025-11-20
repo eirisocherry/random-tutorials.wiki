@@ -154,8 +154,18 @@ Microsoft Edge WebView2 (for programs that use built-in browser): https://go.mic
 <summary> Apps </summary>
 <br>
 
+### Browser
+Google Chrome: https://www.google.com/chrome/ (change downloads path)  
+
+Extensions:  
+- AdGuard: https://chromewebstore.google.com/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg  
+- Dark Reader: https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh  
+- Volume Master: https://chromewebstore.google.com/detail/volume-master/jghecgabfgfdldnmbfkhmffcabddioke  
+- Global Speed (change audio speed with pitch enabled): https://chromewebstore.google.com/detail/global-speed/jpbjcnkcffbooppibceonlgknpkniiff (enable "change pitch" option)  
+- Save image as Type: https://chromewebstore.google.com/detail/save-image-as-type/gabfmnliflodkdafenbcpjdlppllnemd?pli=1  
+- WhatFont: https://whatfonttool.com/  
+
 ### Socials
-Chrome: https://www.google.com/chrome/ (change downloads path)  
 Discord: https://discord.com/ (disable overlays and startup on launch)  
 Telegram: https://desktop.telegram.org/ (portable)  
 Steam: https://store.steampowered.com/about/  
