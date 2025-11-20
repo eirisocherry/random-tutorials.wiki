@@ -82,8 +82,7 @@ You have only two choises:
 ```
 
 I saw a lot of people disabling antivirus for a moment to install a crack, then turning it on again thinking they're safe now  
-Please, never do this bs! If a crack is infected, then your data will be stolen the moment you open an .exe file  
-Toggling antivirus won't change anything  
+Please, never do this bs! If a crack is infected, then your data will be stolen the moment you open an .exe file (toggling antivirus won't change anything)  
 
 <br>
 </details>
