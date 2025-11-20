@@ -23,8 +23,10 @@ Rufus (bootable usb flash maker): https://rufus.ie/en/
 - Check for windows updates  
 - Sync time and date  
 - Show seconds: https://www.youtube.com/watch?v=_C84RVolDpM  
-- Add additional language for a keyboard layout if needed (ex: Russian)  
-- Install NVIDIA drivers: https://www.nvidia.com/en-us/drivers/  
+- Add additional keyboard layout if needed (ex: Russian Keyboard Layout)  
+- Install GPU drivers:  
+NVIDIA: https://www.nvidia.com/en-us/drivers/  
+AMD: https://www.amd.com/en/support/download/drivers.html  
 
 <br>
 </details>
