@@ -14,7 +14,7 @@ Rufus (bootable usb flash maker): https://rufus.ie/en/
 
 
 <details>
-<summary> ⚠️ What NOT TO DO after windows installation </summary>
+<summary> What NOT TO DO after windows installation </summary>
 <br>
 
 <details>
