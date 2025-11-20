@@ -59,13 +59,31 @@ They will not increase your fps and most likely will damage your system
 
 <img width="641" height="326" alt="image" src="https://github.com/user-attachments/assets/2a9bf3dc-ac09-44cb-befc-b742009034ec" />  
 
-DO NOT use any antivirus besides Windows Defender, it's good enough already  
+You have only two choises:
 
-Gaming/Editing wise: DO NOT use any antivirus at all, as it drastically reduces performance and blocks a lot of small/unlicensed apps that you probably want to use  
+1) Always have antivirus enabled and never ignore its warnings
+```diff
++ Pros  
++ Your data will be slightly protected  
 
-If you're planning to use unlicenced apps or cracks, feel free to fully disable antivirus, it will not save your pc you anyways  
+- Cons  
+- Performace expensive: antivirus always scanning your system in realtime  
+- Financially expensive: you will be forced to use only licenced apps which are usually paid (no cracks, no unlicenced apps)  
+```
+
+2) Fully disable antivirus
+```diff
++ Pros
++ Performance boost: no more realtime scanning by antivirus  
++ Everything is free: you can use any cracks and unlicenced apps  
+
+- Cons
+- Your data can be easily stolen, but it's okay, I will tell later why  
+```
+
 I saw a lot of people disabling antivirus for a moment to install a crack, then turning it on again thinking they're safe now  
-Please, never do this bs, if a crack is infected, then your data will be stolen the moment you open an .exe file, toggling antivirus won't change anything  
+Please, never do this bs! If a crack is infected, then your data will be stolen the moment you open an .exe file  
+Toggling antivirus won't change anything  
 
 <br>
 </details>
