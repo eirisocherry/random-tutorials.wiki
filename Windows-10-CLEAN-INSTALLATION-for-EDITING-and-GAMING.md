@@ -152,22 +152,36 @@ Microsoft Edge WebView2 (for programs that use built-in browser): https://go.mic
 <summary> Apps </summary>
 <br>
 
+### Socials
 Chrome: https://www.google.com/chrome/ (change downloads path)  
-Lightshot: https://app.prntscr.com/en/index.html (set "Pause" and "End" binds)  
 Discord: https://discord.com/ (disable overlays and startup on launch)  
 Telegram: https://desktop.telegram.org/ (portable)  
+Steam: https://store.steampowered.com/about/  
+SDA (steam authenticator for pc): https://github.com/Jessecar96/SteamDesktopAuthenticator  
+
+### Utility
 Notepad++: https://github.com/notepad-plus-plus/notepad-plus-plus/releases (Settings > Preferences > Dark Mode)  
+Lightshot: https://app.prntscr.com/en/index.html (set "Pause" and "End" binds)  
 
 ### Media Player & Codecs
 K-Lite-Codec-Pack: https://codecguide.com/download_kl.htm (decline infatica p2b installation)  
 Quicktime codec: https://support.apple.com/en-us/106375  
 UtVideo codec: https://www.videohelp.com/software/Ut-Video-Codec-Suite  
 
+### Clips
+LosslessCut (clips cutter): https://github.com/mifi/lossless-cut  
+Handbrake (video converter): https://handbrake.fr/  
+.NET 6.0 Desktop Runtime (required for handbrake to work): https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.36-windows-x64-installer?cid=getdotnetcore  
+
 ### Audio
 Focusrite (drivers for focusrite audio interface owners): https://downloads.focusrite.com/focusrite/scarlett-3rd-gen/scarlett-solo-3rd-gen  
 
 ### Recording
 OBS: https://obsproject.com/  
+
+### Roblox
+Roblox Account Manager: https://github.com/ic3w0lf22/Roblox-Account-Manager  
+- Set framerate cap to 0: `C:\Users\<USER>\AppData\Local\Roblox\GlobalBasicSettings_13.xml`  
 
 <br>
 </details>
