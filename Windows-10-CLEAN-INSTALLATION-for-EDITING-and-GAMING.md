@@ -114,7 +114,7 @@ Avoid connecting to Wi-Fi, use cellular data as it is more secure
 <summary> First steps after windows installation </summary>
 <br>
 
-- Active windows  
+- Activate windows  
 - Check for windows updates  
 - Sync time and date  
 - Show seconds: https://www.youtube.com/watch?v=_C84RVolDpM  
@@ -175,8 +175,8 @@ Microsoft Edge WebView2 (for programs that use built-in browser): https://go.mic
 <br>
 
 ### General
-- Disable game bar
-- Set powerplan to "High Performance"
+- Disable game bar  
+- Set powerplan to "High Performance"  
 
 ### Mouse
 - Disable mouse acceleration  
