@@ -132,11 +132,10 @@ AMD: https://www.amd.com/en/support/download/drivers.html
 <summary> Important libraries (necessary for most programs and games to work) </summary>
 <br>
 
-Microsoft Visual C++ Redistributable (for most programs): ###  
-.NET Framework (for most programs): https://dotnet.microsoft.com/en-us/download/dotnet-framework  
-RuntimePack Lite (for old programs): ###  
-DirectX (for games): https://www.microsoft.com/en-us/download/details.aspx?id=35  
-Microsoft Edge WebView2 (for programs that use built-in browser): https://go.microsoft.com/fwlink/p/?LinkId=2124703  
+Microsoft Visual C++ Redistributable: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170  
+.NET Framework: https://dotnet.microsoft.com/en-us/download/dotnet-framework  
+DirectX: https://www.microsoft.com/en-us/download/details.aspx?id=35  
+Microsoft Edge WebView2: https://go.microsoft.com/fwlink/p/?LinkId=2124703  
 
 <br>
 </details>
