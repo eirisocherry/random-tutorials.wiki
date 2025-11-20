@@ -67,7 +67,7 @@ You have only two choises:
 + Your data will be slightly protected  
 
 - Cons  
-- Performace expensive: antivirus always scanning your system in realtime  
+- Performance expensive: antivirus always scanning your system in realtime  
 - Financially expensive: you will be forced to use only licenced apps which are usually paid (no cracks, no unlicenced apps)  
 ```
 
