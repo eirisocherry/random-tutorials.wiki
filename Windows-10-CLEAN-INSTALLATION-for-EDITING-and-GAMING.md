@@ -1,5 +1,3 @@
-# Disclaimer
-
 <details>
 <summary> Getting ready </summary>
 <br>
@@ -9,6 +7,86 @@
 - Download Windows 10 ISO and make a bootable usb flash:  
 Windows 10 ISO: https://uupdump.net/selectlang.php?id=c3d000fb-037b-488b-bf52-7530171bfbd3  
 Rufus (bootable usb flash maker): https://rufus.ie/en/  
+
+<br>
+</details>
+
+
+
+<details>
+<summary> ⚠️ What NOT TO DO after windows installation </summary>
+<br>
+
+<details>
+<summary> >>> Drivers </summary>
+<br>
+
+<img width="763" height="321" alt="Screenshot_3" src="https://github.com/user-attachments/assets/fdc31b3e-50a6-40b6-a772-7280327cbaa0" />  
+
+
+Almost all necessary drivers will be automatically installed by Windows Updates  
+
+Missing drivers should be installed manually from official websites  
+Things that usually require manual drivers installation: GPU, Audio Interface, Microphone, fancy Mouse/Keyboard/Headphones  
+
+Do not use any software that automatically installs/updates all drivers such as driver booster, driver pack etc  
+They will most likely break or infect your system  
+
+If you have a really old pc/laptop, then some drivers may indeed be missing and impossible to find  
+For such case you can try to use trusted Snappy Driver Installer: https://www.glenn.delahoy.com/snappy-driver-installer-origin/  
+Do not install/update all drivers at once, select only those that you have problems with  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> Optimizers </summary>
+<br>
+
+<img width="790" height="559" alt="image" src="https://github.com/user-attachments/assets/f8a2b008-b1c5-4a7d-8d90-a168ca72c8f8" />  
+
+DO NOT use any optimizers such as Windows Manager, AusLogics BoostSpeed, Advanced SystemCare, AVG PC TuneUp (TuneUp Utilities) and many other  
+They will not increase your fps and most likely will damage your system  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> Antivirus </summary>
+<br>
+
+<img width="641" height="326" alt="image" src="https://github.com/user-attachments/assets/2a9bf3dc-ac09-44cb-befc-b742009034ec" />  
+
+DO NOT use any antivirus besides Windows Defender, it's good enough already  
+
+Gaming/Editing wise: DO NOT use any antivirus at all, as it drastically reduces performance and blocks a lot of small/unlicensed apps that you probably want to use  
+
+If you're planning to use unlicenced apps or cracks, feel free to fully disable antivirus, it will not save your pc you anyways  
+I saw a lot of people disabling antivirus for a moment to install a crack, then turning it on again thinking they're safe now  
+Please, never do this bs, if a crack is infected, then your data will be stolen the moment you open the .exe file, toggling antivirus won't change anything  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> Safety </summary>
+<br>
+
+<img width="661" height="369" alt="image" src="https://github.com/user-attachments/assets/c9b22e97-023e-4530-b9df-9076dcb2136e" />  
+
+NEVER store sensitive data on your pc, especially credit cards and crypto  
+If your pc is connected to the internet, you're already at a risk of being hacked  
+If you install even one unlicensed application, browser extension, or a cracked program, you should assume your data has already been compromised  
+
+For maximum security, get a second phone (preferably an iPhone) and use it exclusively for payments and storing sensitive data  
+Avoid connecting to WiFi, use cellular data, it is more secure  
+
+<br>
+</details>
+
 
 <br>
 </details>
