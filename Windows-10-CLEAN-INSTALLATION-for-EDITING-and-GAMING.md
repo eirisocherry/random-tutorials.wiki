@@ -99,7 +99,7 @@ If your pc is connected to the internet, you're already at a risk of being hacke
 If you install even one unlicensed application, browser extension, or a cracked program, you should assume your data has already been compromised  
 
 For maximum security, get a second phone (preferably an iPhone) and use it exclusively for payments and storing sensitive data  
-Avoid connecting to WiFi, use cellular data, it is more secure  
+Avoid connecting to Wi-Fi, use cellular data as it is more secure  
 
 <br>
 </details>
