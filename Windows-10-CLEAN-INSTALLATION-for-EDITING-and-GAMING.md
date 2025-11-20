@@ -65,7 +65,7 @@ Gaming/Editing wise: DO NOT use any antivirus at all, as it drastically reduces 
 
 If you're planning to use unlicenced apps or cracks, feel free to fully disable antivirus, it will not save your pc you anyways  
 I saw a lot of people disabling antivirus for a moment to install a crack, then turning it on again thinking they're safe now  
-Please, never do this bs, if a crack is infected, then your data will be stolen the moment you open the .exe file, toggling antivirus won't change anything  
+Please, never do this bs, if a crack is infected, then your data will be stolen the moment you open an .exe file, toggling antivirus won't change anything  
 
 <br>
 </details>
@@ -172,7 +172,7 @@ Microsoft Edge WebView2 (for programs that use built-in browser): https://go.mic
 - Adjust Nvidia 3d settings  
 - Adjust Nvidia display settings  
 
-### Properties of the <game>.exe
+### Properties of a <game>.exe
 - Disable Fullscreen Optimization
 
 ### Timer Resolution
