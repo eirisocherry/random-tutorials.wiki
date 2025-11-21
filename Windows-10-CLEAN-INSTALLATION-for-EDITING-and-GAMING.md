@@ -135,10 +135,8 @@ AMD: https://www.amd.com/en/support/download/drivers.html
 Microsoft Visual C++ Redistributable:
 - Official link: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170  
 - Unofficial link (installs all c++ packages at once): https://www.majorgeeks.com/files/details/visual_c_redistributable_runtimes_aio_repack.html  
-
 .NET Framework: https://dotnet.microsoft.com/en-us/download/dotnet-framework  
 DirectX: https://www.microsoft.com/en-us/download/details.aspx?id=35  
-Microsoft Edge WebView2: https://go.microsoft.com/fwlink/p/?LinkId=2124703  
 
 <br>
 </details>
@@ -154,12 +152,8 @@ Microsoft Edge WebView2: https://go.microsoft.com/fwlink/p/?LinkId=2124703
 - Disable Windows Defender real time protection  
 - Disable Windows Defender: https://www.sordum.org/9480/  
 - Disable Windows Updates: https://www.sordum.org/9470/  
-
-### Windows 10 Tweaker: https://win10tweaker.ru/  
 - Delete metro apps  
 - Get full admin access (Stop and disable User Account Control)  
-- Unlock classic "Windows Photo Viewer" (optional)  
-<img width="610" height="461" alt="image" src="https://github.com/user-attachments/assets/3cdebae1-0bc3-4b47-a202-4097a7febc41" />  
 
 ### Other
 - Disable defragmentation for ssd  
@@ -192,7 +186,7 @@ Microsoft Edge WebView2: https://go.microsoft.com/fwlink/p/?LinkId=2124703
 - Adjust Nvidia display settings  
 
 ### Properties of a <game>.exe
-- Disable Fullscreen Optimization
+- Disable Fullscreen Optimization  
 
 ### Timer Resolution
 - Disable HPET  
@@ -224,10 +218,10 @@ Microsoft Edge WebView2: https://go.microsoft.com/fwlink/p/?LinkId=2124703
 - Set a black theme in windows personalization  
 
 ### Taskbar
-- Hide search
-- Hide weather
-- Disable notifications and notification icon
-- Disable bluetooth
+- Hide search  
+- Hide weather  
+- Disable notifications and notification icon  
+- Disable bluetooth  
 
 ### Desktop
 - Pin "Recycle Bin" to the "Explorer"  
