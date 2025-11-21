@@ -153,8 +153,8 @@ DirectX: https://www.microsoft.com/en-us/download/details.aspx?id=35
 - Disable Windows Defender real time protection  
 - Disable Windows Defender: https://www.sordum.org/9480/  
 - Disable Windows Updates: https://www.sordum.org/9470/  
-- Delete metro apps  
-Windows 10:  
+- Delete UWP apps  
+Windows 10: https://www.youtube.com/watch?v=Se1yxs3raes  
 Windows 11: https://github.com/Raphire/Win11Debloat  
 - Get full admin access (Stop and disable User Account Control)  
 
