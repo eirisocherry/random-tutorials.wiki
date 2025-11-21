@@ -2,10 +2,11 @@
 <summary> Getting ready </summary>
 <br>
 
-- View and backup your Windows 10 Licence Key (if you have a legal one): https://internet-lab.ru/winkey  
+- View and backup your Windows Licence Key (if you have a legal one): https://internet-lab.ru/winkey  
 - Backup all your valuable data (passwords, game configs, plugins, scripts, presets, videos, photos etc) to a cloud or another disk that doesn't have windows installed on  
-- Download Windows 10 ISO and make a bootable usb flash:  
+- Download Windows ISO and make a bootable usb flash:  
 Windows 10 ISO: https://uupdump.net/selectlang.php?id=c3d000fb-037b-488b-bf52-7530171bfbd3  
+Windows 11 ISO: https://uupdump.net/fetchupd.php?arch=amd64&ring=retail  
 Rufus (bootable usb flash maker): https://rufus.ie/en/  
 
 <br>
@@ -153,6 +154,8 @@ DirectX: https://www.microsoft.com/en-us/download/details.aspx?id=35
 - Disable Windows Defender: https://www.sordum.org/9480/  
 - Disable Windows Updates: https://www.sordum.org/9470/  
 - Delete metro apps  
+Windows 10:  
+Windows 11: https://github.com/Raphire/Win11Debloat  
 - Get full admin access (Stop and disable User Account Control)  
 
 ### Other
